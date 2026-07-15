@@ -1,0 +1,25 @@
+{
+    "player": {
+        "seek_seconds": 10,
+        "volume_step": 5,
+        "control_hide_delay": 3000
+    },
+
+    "subtitle": {
+        "x": "screen_width / 2",
+        "y": "screen_height - (screen_height / 5)",
+        "position_step": 20,
+        "delay_step_ms": 10,
+        "default_delay": 0
+    },
+
+    "audio": {
+        "delay_step_ms": 10,
+        "default_delay": 0
+    },
+
+    "video": {
+        "start_fullscreen": false,
+        "hardware_acceleration": true
+    }
+}
